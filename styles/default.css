@@ -1,0 +1,122 @@
+﻿@import url("layout.css");
+/*------------------------------Developed by-------------------------
+								   TUSHAR
+---------------------------------------------------------------------*/
+body {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 0.8em;
+	background-color:#FFCC33;
+	color:#334205;
+}
+#container {
+	width: 970px;
+	margin: 10px auto;
+	background-image:url('../images/nav.gif');
+	background-repeat:repeat-y;
+	background-position:left;
+	border:thin #334205 solid;
+	background-color:white;
+}
+#masthead {
+	text-align: center;
+	width: 970px;height:150px;
+	background-color:#FF6600;
+	background-image:url('../images/banner.gif');
+	background-position:center;
+	}
+#navigation {
+	position: relative;
+	float: left;
+	width: 200px;
+	color:#334205;
+}
+#content {
+	float: left;
+	width: 750px;
+	padding: 10px;
+	background-color: #fff;
+	line-height:25px;
+}
+#footer {
+	text-align: center;
+	clear: both;
+	width: 970px;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	background:#8AB30E url('../images/footer.gif') repeat-x;
+}
+/* Navigation Styles */
+#navigation ul {
+	list-style-type: none;
+	width: 100%;
+	display: block;
+	margin: 0;
+	padding: 0;
+}
+#navigation li {
+	display: block;
+	margin: 0;
+	padding: 0;
+	background-image:url('../images/navBu.gif');
+	background-repeat:no-repeat;
+	border:thin #334205 solid;
+	text-align:center;
+	font-weight:bold;
+}
+#navigation a {
+	text-decoration: none;
+	display: block;
+	padding: 5px;
+	color:#334205;
+}
+#navigation a:hover {
+	color:purple;
+	text-decoration: none;
+	background-image:url('../images/navB.gif');
+	background-repeat:no-repeat;
+}
+/* Content Styles */
+#content h1 {
+	color: #3d6c87;
+}
+#content p {
+	text-align:justify;
+}
+#content table {
+	width:100%;
+}
+#content li {
+	text-align:justify;
+	padding-bottom:20px;
+}
+#content img {
+	padding: 5px;
+	border: 1px solid #808080;
+}
+/* Footer Styles */
+#footer p {
+	color: #808080;
+	margin-top: 5px;
+}
+#footer a {
+	color:black;
+	font-weight:bold;
+	text-decoration:none;
+}
+#footer a:hover {
+	text-decoration: underline;
+}
+a {
+	color: #5f8ea9;
+	text-decoration: underline;
+}
+a:hover {
+	color: #33627d;
+	text-decoration: underline;
+}
+.style_bold {
+	font-weight: bold;
+}
+.style_italic {
+	font-style: italic;
+}
